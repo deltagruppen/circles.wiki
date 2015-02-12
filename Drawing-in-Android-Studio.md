@@ -1,3 +1,3 @@
 To be able to draw figures, the following four classes is necessary: `android.graphics.Bitmap`, `android.graphics.Canvas`, `android.graphics.Paint` and `android.graphics.Path`. Bitmap holds the pixels, Canvas holds whatever is drawn, Paint is the color and Path is for example geometric shapes.
 
-For a tutorial _http://code.tutsplus.com/tutorials/android-sdk-create-a-drawing-app-interface-creation--mobile-19021_ seems to be a decent choice.
+For a tutorial _http://code.tutsplus.com/tutorials/android-sdk-create-a-drawing-app-interface-creation--mobile-19021_ seems to be a decent choice, as well as _http://developer.android.com/training/custom-views/custom-drawing.html_.
