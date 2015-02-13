@@ -6,9 +6,10 @@ A psuedocode example follows:
 
 `public void drawACircle () {`
 
+    Bitmap bitmap = Bitmap.createBitmap(width, height, config);
     Some other code
-    Canvas c = new Canvas;
-    c.drawCircle(float x-coord, float y-coord, float radius, paint color)
+    Canvas c = new Canvas(bitmap);
+    c.drawCircle(float x-coord, float y-coord, float radius, paint color);
     Yet some other code
 `}`
 
